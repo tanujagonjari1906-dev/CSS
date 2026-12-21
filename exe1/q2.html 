@@ -1,0 +1,13 @@
+<html>
+<head>
+<title>Document Write</title>
+</head>
+<body>
+<script>
+document.write("<h1>Welcome to JavaScript</h1>");
+document.write("<b>This is Bold Text</b><br>");
+document.write("<i>This is Italic Text</i><br>");
+document.write(<h3>Thank You</h3>");
+</script>
+</body>
+</html>
